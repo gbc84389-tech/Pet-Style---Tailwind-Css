@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+    color: #0f0e47;
+    background-color: #8686ac;
+}
+
+button {
+    background-color: #505081;
+    color: #0f0e47;
+}
+
+.bg-blue-50 {
+    background-color: #505081;
+}
+
+.text-blue-50 {
+    color: #0f0e47;
+}
+
+.rounded-xl {
+    border-radius: 10px;
+}
